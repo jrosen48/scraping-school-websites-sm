@@ -1,0 +1,33 @@
+# NCES School Social Media Scraper
+# Core dependencies
+
+# HTTP and scraping
+requests>=2.31.0
+aiohttp>=3.9.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Data handling
+pandas>=2.1.0
+pyarrow>=14.0.0
+
+# Database for checkpointing
+sqlite3-api>=2.0.0  # Built-in, but documented
+
+# Rate limiting and async
+aiolimiter>=1.1.0
+tenacity>=8.2.0
+
+# URL parsing and validation
+tldextract>=5.1.0
+validators>=0.22.0
+
+# Progress and logging
+tqdm>=4.66.0
+rich>=13.7.0
+
+# CLI
+click>=8.1.0
+
+# Optional: for parallel processing
+aiofiles>=23.2.0
